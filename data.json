@@ -1,0 +1,42 @@
+{
+  "Kerala": {
+    "Thiruvananthapuram": {
+      "Kazhakkoottam": {
+        "soil": "Laterite",
+        "crops": ["Coconut", "Banana", "Tapioca"]
+      },
+      "Varkala": {
+        "soil": "Alluvial",
+        "crops": ["Rice", "Vegetables"]
+      }
+    },
+    "Kollam": {
+      "Kottarakkara": {
+        "soil": "Alluvial",
+        "crops": ["Rice", "Banana"]
+      },
+      "Paravur": {
+        "soil": "Laterite",
+        "crops": ["Coconut", "Vegetables"]
+      }
+    }
+  },
+  "Karnataka": {
+    "Bangalore": {
+      "Whitefield": {
+        "soil": "Red Loam",
+        "crops": ["Tomato", "Carrot"]
+      },
+      "Yelahanka": {
+        "soil": "Black Cotton",
+        "crops": ["Maize", "Beans"]
+      }
+    },
+    "Mysore": {
+      "Nanjangud": {
+        "soil": "Black Cotton",
+        "crops": ["Sugarcane", "Maize"]
+      }
+    }
+  }
+}
